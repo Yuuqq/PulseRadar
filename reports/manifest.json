@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-12T22:35:29.803736+00:00",
+  "generated_at": "2026-12-13T10:09:45.503174+00:00",
   "reports": [
     {
       "date": "2026-04-16",
@@ -1661,6 +1661,16 @@
       "stats_count": 22,
       "path": "reports/2026-12-13/06-35.html",
       "generated_at": "2026-12-12T22:35:29.803714+00:00"
+    },
+    {
+      "date": "2026-12-13",
+      "time": "18:09",
+      "mode": "current",
+      "mode_label": "当前榜单",
+      "total_titles": 426,
+      "stats_count": 20,
+      "path": "reports/2026-12-13/18-09.html",
+      "generated_at": "2026-12-13T10:09:45.503155+00:00"
     }
   ]
 }
